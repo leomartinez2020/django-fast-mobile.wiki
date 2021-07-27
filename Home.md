@@ -1,6 +1,6 @@
 Welcome to the django-fast-mobile wiki!
 
-I had issues using supewrvisor to run celery tasks on the background
+I had issues using supervisor to run celery tasks on the background
 
 What I had to do:
 
@@ -47,4 +47,19 @@ nodaemon=true
 ;stdout_logfile=/var/log/myproject/celery.log
 ;stderr_logfile=/var/log/myproject/celery.err.log"
 ```
+I had to put the log files in my project directory. The line with "user" was not necessary. It is important to have access to these files. Otherwise you get the error EACCES.
 
+
+
+The socket and supervisord lines are necessary to run the process.
+
+After modifying the file, you have to run (be sure virtualenv is activated):
+* supervisorctl reread
+* supervisorctl update
+* supervisorctl status django-fast-mobile_celery
+
+To make sure there are no errors. The final output should be:
+
+```
+django-fast-mobile_celery        RUNNING   pid 89803, uptime 0:13:22
+```
