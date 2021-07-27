@@ -63,3 +63,9 @@ To make sure there are no errors. The final output should be:
 ```
 django-fast-mobile_celery        RUNNING   pid 89803, uptime 0:13:22
 ```
+
+These sources helped me:
+
+* https://gist.github.com/mau21mau/9371a95b7c14ddf7000c1827b7693801
+* https://www.codingforentrepreneurs.com/blog/hello-linux-celery-supervisor
+* https://askubuntu.com/questions/911940/error-ini-file-does-not-include-supervisorctl-section
