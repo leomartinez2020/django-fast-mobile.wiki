@@ -1,6 +1,6 @@
 Welcome to the django-fast-mobile wiki!
 
-I had issues using supervisor to run celery tasks on the background
+I had issues using supervisor to run celery tasks on the background. It took me a couple of hours googling and tweaking the code.
 
 What I had to do:
 
